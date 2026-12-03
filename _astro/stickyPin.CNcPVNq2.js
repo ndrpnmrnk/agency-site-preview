@@ -1,0 +1,1 @@
+function e(e,t,n){let r=document.createElement(`div`);r.className=`sticky-wrap`,e.before(r),r.append(e);let i=()=>{e.style.position=`sticky`,e.style.top=`${Math.round(t())}px`,r.style.height=`${e.offsetHeight+Math.round(n())}px`};return i(),{wrap:r,apply:i,revert(){e.style.removeProperty(`position`),e.style.removeProperty(`top`),r.before(e),r.remove()}}}export{e as t};
